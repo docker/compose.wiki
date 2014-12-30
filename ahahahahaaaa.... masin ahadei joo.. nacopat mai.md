@@ -1,1 +1,0 @@
-mamulak si sadar tong nek
