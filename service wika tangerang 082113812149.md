@@ -1,15 +1,14 @@
-Melayani Service / Perbaikan Dan Penjualan Solahart.
-
-seprti;
-
-bocor,
-
-air tidak panas
-
-naik turun unit dll.
-
-Kami melayani service water heater semua merk dan model, dengan penanganan sesuai standar spesifikasi pabrikannya, menjamin pelayanan kami sesuai dengan yang diperlukan dan memberikan rekomendasi mengenai solusi yang paling ekonomis﻿.
-
-hubungi ;
-
-Andre wijaya,  HP 02199148689
+SERVICE PEMANAS AIR SOLAHART/WIKA SWH
+Cp:082113812149
+SERVICE
+SOLAHART SOLAR WATER HEATER TENAGA MATAHARI
+Apakah Pemanas air anda bermasalah
+Lihat dibawah ini masalah pemanas air anda
+* TIDAK PANAS
+* BOCOR
+* PENGGANTIAN SEPAREPART.
+* PENURUNAN UNIT & PENAIKAN UNIT.
+* PEMASANGAN INSTALASI.
+UNTUK INPORMASI LEBIH LANJUT:
+CV-FIKRI MANDIRI JAYA Telpn (021)71231659
+hp:082113812149
