@@ -1,1 +1,0 @@
-http://www.ustream.tv/channel/jual-talang-lindab-jakarta-barat-087820647381
