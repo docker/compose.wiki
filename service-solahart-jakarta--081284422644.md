@@ -1,1 +1,0 @@
-http://tanggamasutama.ideascale.com/a/ideas/recent/campaign-filter/byids/campaigns/10810/stage/active
