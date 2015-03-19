@@ -1,6 +1,6 @@
 ## Compose Project Planning
 
-The **Compose Project** uses an [Open-Source Planning Process](https://github.com/amylindburg/compose/wiki/Open-Source-Planning-Process) to define the [Compose Roadmap](https://github.com/docker/compose/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/compose/milestones).
+The **Compose Project** uses an [Open-Source Planning Process](https://github.com/docker/compose/wiki/Open-Source-Planning-Process) to define the [Compose Roadmap](https://github.com/docker/compose/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/compose/milestones).
 
 Project Pages define the goals of each Milestone and identify current progress.
 
