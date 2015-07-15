@@ -4,6 +4,8 @@ The **Compose Project** uses an [Open-Source Planning Process](https://github.co
 
 Project Pages define the goals of each Milestone and identify current progress.
 
+We use a [Waffle.io board](https://waffle.io/docker/compose) to keep track of what we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
+
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
 | [Compose 1.5.0](https://github.com/docker/compose/wiki/1.5.0-Milestone-Project-Page) | 10/06/2015 |   |  Docker 1.9.0 |
