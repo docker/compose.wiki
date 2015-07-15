@@ -2,9 +2,9 @@
 
 The **Compose Project** uses an [Open-Source Planning Process](https://github.com/docker/compose/wiki/Open-Source-Planning-Process) to define the [Compose Roadmap](https://github.com/docker/compose/blob/master/ROADMAP.md) and the content of each [Milestone](https://github.com/docker/compose/milestones).
 
-Project Pages define the goals of each Milestone and identify current progress.
+We use a [Waffle.io board](https://waffle.io/docker/compose) to keep track of specific things we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
 
-We use a [Waffle.io board](https://waffle.io/docker/compose) to keep track of what we are working on and planning to work on. If you're looking for things to work on, stuff in the backlog is a great place to start.
+Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
