@@ -8,7 +8,8 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
-| [Compose 1.5.0](https://github.com/docker/compose/wiki/1.5.0-Milestone-Project-Page) | 10/29/2015 | [Sprint 26 ](https://github.com/docker/compose/wiki/1.5.0-Milestone-Project-Page#sprint-goals)  |  Docker 1.9.0 |
+| [Compose 1.6.0](https://github.com/docker/compose/wiki/1.56.0-Milestone-Project-Page) | TBD |  |  Docker 1.10.0 |
+| [Compose 1.5.0](https://github.com/docker/compose/wiki/1.5.0-Milestone-Project-Page) | 10/29/2015 | [Sprint 27 ](https://github.com/docker/compose/wiki/1.5.0-Milestone-Project-Page#sprint-goals)  |  Docker 1.9.0 |
 | [Compose 1.4.0](https://github.com/docker/compose/wiki/1.4.0-Milestone-Project-Page) | 08/11/2015 |   |  Docker 1.8.0 |
 | [Compose 1.3.0](https://github.com/docker/compose/wiki/1.3.0-Milestone-Project-Page) | 06/18/2015 | |  Docker 1.7.0 |
 | [Compose 1.2.0](https://github.com/docker/compose/wiki/1.2.0-Milestone-Project-Page)|  04/16/2015 |   |  Docker 1.6.0 |
